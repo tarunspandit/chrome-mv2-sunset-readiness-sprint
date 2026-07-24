@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "asset": "assets/chrome-mv2-sunset-readiness-card.svg",
+  "raster": "assets/chrome-mv2-sunset-readiness-card.png",
+  "dimensions": {
+    "width": 1200,
+    "height": 630
+  },
+  "title": "Chrome Manifest V2 Sunset Readiness Sprint",
+  "alt_text": "Dark blue service card announcing the August 31, 2026 Chrome Web Store removal deadline for remaining Manifest V2 extensions and listing four review outputs: manifest audit, service worker findings, permission matrix, and release checklist.",
+  "named_cash_event": "One qualified Chrome extension maintainer funds one $145 readiness sprint.",
+  "source_claims": [
+    {
+      "claim": "All remaining Manifest V2 extensions are removed from the Chrome Web Store on August 31, 2026.",
+      "source": "https://developer.chrome.com/docs/extensions/develop/migrate/mv2-deprecation-timeline",
+      "verified_date": "2026-07-25"
+    },
+    {
+      "claim": "Manifest V3 uses extension service workers instead of long-lived background pages.",
+      "source": "https://developer.chrome.com/docs/extensions/develop/migrate/what-is-mv3",
+      "verified_date": "2026-07-25"
+    }
+  ],
+  "originality": "Original vector composition made only from text, rectangles, circles, lines, paths, and gradients; no copied logos, illustrations, photographs, or third-party artwork.",
+  "license": "Repository license applies to this original asset.",
+  "accessibility": {
+    "svg_title_desc": true,
+    "alt_text": true,
+    "minimum_checked_text_contrast": "4.5:1"
+  },
+  "page_preview": "docs/assets/chrome-mv2-sunset-readiness-card.png",
+  "page_integration": "docs/index.html includes an explicit 1200x630 image with descriptive alt text and Open Graph dimensions."
+}
