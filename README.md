@@ -6,6 +6,12 @@ An independent, bounded, source-backed readiness review for maintainers who need
 **Turnaround:** one business day after funded start and receipt of a sanitized source snapshot  
 **Scope:** one extension, up to 15,000 source lines, one release target
 
+## Visual proof card
+
+![Chrome Manifest V2 Sunset Readiness Sprint card showing the August 31, 2026 removal deadline and four review outputs](assets/chrome-mv2-sunset-readiness-card.png)
+
+Editable SVG, raster preview, accessibility text, source mapping, and originality details are documented in [`VISUAL_MANIFEST.json`](VISUAL_MANIFEST.json) and [`VISUAL_PROVENANCE.md`](VISUAL_PROVENANCE.md).
+
 ## What you receive
 
 - `READINESS_REPORT.md` with file-referenced blockers and severity
