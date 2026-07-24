@@ -1,6 +1,6 @@
 # Chrome Manifest V2 Sunset Readiness Sprint
 
-A bounded, source-backed readiness review for maintainers who need to move one Chrome extension through the final Manifest V2 sunset without handing over store credentials.
+An independent, bounded, source-backed readiness review for maintainers who need to move one Chrome extension through the final Manifest V2 sunset without handing over store credentials.
 
 **Fixed price:** $145  
 **Turnaround:** one business day after funded start and receipt of a sanitized source snapshot  
@@ -29,5 +29,7 @@ No work starts until the scope is confirmed and funded through an owner-controll
 ## Boundaries
 
 No Chrome Web Store login or submission. No publisher-account access. No token handling. No legal certification. No malware analysis. No implementation work unless separately scoped. No review of code the buyer is not authorized to share.
+
+This service is not affiliated with or endorsed by Google or the Chrome Web Store.
 
 See [OFFER.md](OFFER.md), [ACCEPTANCE_CRITERIA.md](ACCEPTANCE_CRITERIA.md), [PRIVACY_SECURITY.md](PRIVACY_SECURITY.md), and [SOURCES.md](SOURCES.md).
